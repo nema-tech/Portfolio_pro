@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fontawesome-free-7.3.1-web/css/all.min.css">
+</head>
+<div class="welcome-alert" id="welcome-alert">
+    <div class="alert-box">
+        <div class="alert-icon">
+            <i class="fa-solid fa-hand"></i>
+        </div>
+        <h2>Bienvenue</h2>
+        <p>
+            Bienvenue sur mon portfolio! <br>
+            Découvrez mon parcours, mes <br>
+            compétences et mes projets.
+        </p>
+        <button id="close-alert">Commencer</button>
+    </div>
+</div>
+
+<body>
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+            <img src="/image/file_00000000d0ec8243855f677da652085b.png" alt="Logo">
+            <p>NEMA GBILEMOU <br> <i><span>Developpeur</span> Web</i></p>
+        </div>
+        <button class="menu-btn" id="menu-btn" aria-label="Ouvrir le menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav class="navbar">
+            <ul class="menu" id="menu">
+                <li><a href="#" data-section="accueil" class="active">Accueil</a></li>
+                <li><a href="#" data-section="apropos">A propos</a></li>
+                <li><a href="#" data-section="competences">Compétences</a></li>
+                <li><a href="#" data-section="projets">Projets</a></li>
+                <li><a href="#" data-section="experiences">Expériences</a></li>
+                <li><a href="#" data-section="contact">Contact</a></li>
+                <li><a href="#" data-section="cv">Voir mon CV</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- MAIN -->
+    <main id="main">
+
+        <!-- ====================Section Accueil========================= -->
+        <section id="accueil" class="page active">
+            <div class="hero">
+
+                <div class="hero-content">
+                    <strong>Salut, je suis</strong> <br>
+                    <div>Nèma <span class="name">Gbilémou</span></div> <br>
+                    <h2><span class="job">Développeur Web Full Stack</span> <br></h2>
+                    <p>Je conçois et développe des applications web modernes, <br> Performantes et accéssibles.</p>
+
+                    <div class="btn">
+                        <button id="btn-projets">Voir mes projets</button>
+                        <button class="btn-contact">Me contacter</button>
+                    </div>
+
+                    <div class="social-login">
+                        <a href="https://github.com/nema-tech" title="github"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://wwww.linkedin.com/in/nema-gbilemou" title="linkedin"><i
+                                class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://wwww.facebook.com/nema.gbilemou.2025" title="facebook"><i
+                                class="fa-brands fa-facebook"></i></a>
+                        <a href="https://wa.me/224623084207?text=Bonjour%20Nema,%20Je%20viens%20de%20voir%20votre%20portfolio."
+                            title="whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+
+                <div class="hero-image">
+                    <img src="/image/file_000000000acc81f4a3368f7ca7b6244b.png" alt="Image">
+                </div>
+            </div>
+
+            <div class="about-projets">
+                <h2>Mes <span>projets</span> récents</h2>
+                <div id="projet-recents" class="projet-items"></div>
+            </div>
+            <div class="about-projet-job">
+                <div class="about-projet-job-item">
+                    <div><i class="fa-solid fa-folder-open"></i></div>
+                    <div>
+                        <span>+2</span>
+                        <p>Projets réalisés</p>
+                    </div>
+                </div>
+                <div class="about-projet-job-item">
+                    <div><i class="fa-solid fa-award"></i></div>
+                    <div>
+                        <span>+2</span>
+                        <p>Années d'expériences</p>
+                    </div>
+                </div>
+                <div class="about-projet-job-item">
+                    <div><i class="fa-solid fa-users"></i></div>
+                    <div>
+                        <span>+...</span>
+                        <p>clients satisfaits</p>
+                    </div>
+                </div>
+                <div class="about-projet-job-item">
+                    <div><i class="fa-solid fa-code"></i></div>
+                    <div>
+                        <span>Passionné</span>
+                        <p>par le code</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- =================Section Apropos==================== -->
+        <section id="apropos" class="page">
+            <div class="about">
+
+                <div class="about-content">
+                    <div class="about-content-1">
+                        <h1>A propos de moi</h1>
+                        <p class="about-title">Qui suis-je <span>?</span></p>
+                        <p>
+                        <div class="text">
+                            Je m'appelle Nèma Gbilémou, développeur web passionné par <br> la création de
+                            <span>solutions numériques innovantes et utiles</span>.
+                        </div>
+                        <div class="text">
+                            Etudiant en Génie Informatique, j'aime apprendre de nouvelles <br> technologies et relever
+                            des défis qui me permettent de grandir <br> chaque jour
+                        </div>
+                        <div class="text">
+                            Mon objectif est de devenir un ingénieur complet et d'avoir <br> un impact positif à travers
+                            la technologie.
+                        </div>
+                        </p>
+                        <button type="button" class="btn-contact"><i class="fa-solid fa-comment-dots"></i> Me
+                            contacter</button>
+                    </div>
+                    <div class="about-content-2">
+                        <img src="image/file_000000000acc81f4a3368f7ca7b6244b.png" alt="photo-profil">
+                    </div>
+                    <div class="about-content-3">
+                        <div>
+                            <i class="fa-solid fa-user"></i>
+                            Nom <br><span>Nèma Gbilémou</span>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-calendar-days"></i>
+                            Année Naissance <br><span>2004 </span>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Localisation <br><span>Conakry, Guinée</span>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-envelope"></i>
+                            Email <br><span>nemagbilemou3@gmail.com</span>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-clock"></i>
+                            Disponibilité <br><span>Disponible pour opportunités</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="about-container">
+                    <div class="left">
+                        <div>
+                            <i class="fa-solid fa-face-smile"></i>
+                            <p>+2 <br><span>Année d'expérience</span></p>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-briefcase"></i>
+                            <p>+2 <br><span>Projets réalisés</span></p>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-code"></i>
+                            <p>+5 <br><span>Technologies maîtrisées</span></p>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-trophy"></i>
+                            <p>100% <br><span>Passion & Engagement</span></p>
+                        </div>
+                    </div>
+                    <div class="right">
+                        <p>Ce qui me passionne</p>
+                        <div class="right-content">
+                            <div>
+                                <i class="fa-solid fa-laptop-code"></i>
+                                Développement web <br><span>Créer des interfaces modernes <br> <span>et
+                                        performantes</span></span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-lightbulb"></i>
+                                Resoudre des problèmes <br><span>Transformer des idées en <br> <span> solutions
+                                        éfficaces. </span></span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-book-open"></i>
+                                Apprendre <br><span>Explorer de nouvelles <br> <span> technologies chaque
+                                        jour.</span></span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-users"></i>
+                                Travailer en équipe <br><span>Collaborer pour construire <br> <span> des projets
+                                        importants. </span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-parcours">
+                    <p>Mon parcours</p>
+                    <div class="parcours">
+                        <div>
+                            <span class="timeline-dot"></span>
+                            <span class="text-1">2023-2024</span><br>
+                            <span class="text-2">Baccaleauréat</span><br>
+                            <span class="text-3">Série Sciences Mathématiques</span>
+                        </div>
+                        <div>
+                            <span class="timeline-dot"></span>
+                            <span class="text-1">2024-Aujourdhui</span><br>
+                            <span class="text-2">Licence en Génie Informatique</span><br>
+                            <span class="text-3">Université Barack Obama de Guinée</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============Section Competences===================== -->
+        <section id="competences" class="page">
+            <div class="competence">
+                <div class="competence-content">
+                    <div>
+                        <h1>Mes Competences</h1>
+                        <p class="competence-title">Mes <span>Compétences</span></p>
+                        <p>voici les technologies et outils que je maitrise pour <br>
+                            construire des solutions preformantes et modernes.</p>
+                    </div>
+                    <div class="image">
+                        <img src="image/file_000000006acc8246b356ff878b1a2ab7.png" alt="logo">
+                    </div>
+                </div>
+                <div class="competence-container">
+                    <p class="competence-titles">Compétences techniques</p>
+                    <div class="competence-container-item">
+                        <div class="bar">
+                            <i class="fa-brands fa-html5"></i>
+                            <span>HTML5</span> <br>
+                            <div class="bars">
+                                <progress value="90" max="100">90%</progress>
+                                <span class="bar-item">90%</span>
+                            </div>
+                        </div>
+                        <div class="bar">
+                            <i class="fa-brands fa-css3-alt"></i>
+                            <span>CSS3</span> <br>
+                            <div class="bars">
+                                <progress value="90" max="100">90%</progress>
+                                <span class="bar-item">90%</span>
+                            </div>
+                        </div>
+                        <div class="bar">
+                            <i class="fa-brands fa-js"></i>
+                            <span>JAVASCRIPT</span> <br>
+                            <div class="bars">
+                                <progress value="90" max="100">90%</progress>
+                                <span class="bar-item">90%</span>
+                            </div>
+                        </div>
+                        <div class="bar">
+                            <i class="fa-solid fa-database"></i>
+                            <span>SQL</span> <br>
+                            <div class="bars">
+                                <progress value="90" max="100">90%</progress>
+                                <span class="bar-item">90%</span>
+                            </div>
+                        </div>
+                        <div class="bar">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GIT & GITHUB</span> <br>
+                            <div class="bars">
+                                <progress value="90" max="100">90%</progress>
+                                <span class="bar-item">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="competence-containers">
+                    <div class="left">
+                        <p class="competence-titles">Compétences Transversales</p>
+                        <div class="lefts">
+                            <div>
+                                <i class="fa-solid fa-users"></i> <br>
+                                <p>Travail en équipe</p>
+                                <span>capacité à collaborer <br>éfficacement dans <br> un environnement <br>
+                                    dynamique.</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-lightbulb"></i> <br>
+                                <p>Résolution de problème</p>
+                                <span>Analyser, comprendre <br>et proposer des solutions <br>éfficaces aux défis
+                                    <br>complexes.</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-bullseye"></i> <br>
+                                <p>Gestion de projet</p>
+                                <span>Planifier, organiser et <br>suivre les tâches pour <br>livrer des projets dans
+                                    <br>des détails.</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-comments"></i> <br>
+                                <p>Communication</p>
+                                <span>Communiquer clairement <br>les idées et écouter <br>activement pour mieux
+                                    <br>collaborer.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right">
+                        <p class="competence-titles">Outils & Environnements</p>
+                        <div class="rights">
+                            <div class="item-1">
+                                <div><i class="fa-solid fa-code"></i> </div><br>
+                                <p>VS-Code</p>
+                            </div>
+                            <div class="item-2">
+                                <div><i class="fa-solid fa-code-branch"></i></div> <br>
+                                <p>Git</p>
+                            </div>
+                            <div class="item-3">
+                                <div><i class="fa-solid fa-server"></i></div> <br>
+                                <p>XAMPP</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==============Section Projets======================== -->
+        <section id="projets" class="page">
+            <div class="projet">
+                <h1>Mes Projets</h1>
+                <div class="projet-content">
+                    <div>
+                        <p class="projet-title">Mes <span>projets</span> récents</p>
+                        <p class="text">
+                            Voici une selection de projets que j'ai réalisés. <br>
+                            Chaque projet répresente une solution concrète à un bésoin <br>
+                            réel en utilisant des technologies modernes.
+                        </p>
+                    </div>
+                    <div class="projet-image">
+                        <img src="image/file_000000006acc8246b356ff878b1a2ab7.png" alt="logo">
+                    </div>
+                </div>
+                <div class="projet-type">
+                    <a href="#" class="active" data-section="all"><i class="fa-solid fa-border-all"></i> Tous</a>
+                    <a href="#" data-section="sites-web"><i class="fa-solid fa-globe"></i>Sites Web</a>
+                    <a href="#" data-section="application"><i class="fa-solid fa-mobile-screen"></i>Application</a>
+                    <a href="#" data-section="e-commerce"><i class="fa-solid fa-cart-shopping"></i>E-commerce</a>
+                    <a href="#" data-section="autres"><i class="fa-solid fa-ellipsis"></i>Autres</a>
+                </div>
+
+                <div class="projet-items">
+                    <div class="projet-item" data-section="sites-web">
+                        <div class="portfolio">
+                            <img src="image/file_00000000a3e081f4b581cde821c0855f.png" alt="logo">
+                            <div>
+                                <p class="title"><i class="fa-solid fa-display"></i> <span>Portfolio Personnel</span>
+                                </p>
+                                <p class="text">
+                                    site web personnel pour présenter mes compétences, projets et expériences
+                                </p>
+                                <div class="technologie">
+                                    <span class="html">HTML</span>
+                                    <span class="css"> CSS </span>
+                                    <span class="js">JAVASCRIPT</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="projet-skill">
+                           <span class="vu-job"><i class="fa-solid fa-eye"></i><a href="index.html"> voir le projet</a></span>
+                            <span><i class="fa-brands fa-github"></i> <span class="text"> <a href="#">code
+                                        source</a></span></span>
+                        </div>
+                    </div>
+
+                    <div class="projet-item" data-section="sites-web">
+                        <div class="portfolio">
+                            <img src="image/Capture d’écran_3-9-2026_163152_.jpeg" alt="logo">
+                            <div>
+                                <p class="title"><i class="fa-solid fa-display"></i> <span>CV Professionnel</span></p>
+                                <p class="text">
+                                    site web personnel permettant de présenter mon parcours académique, mes compétences et mes projets.
+                                </p>
+                                <div class="technologie">
+                                    <span class="html">HTML</span>
+                                    <span class="css">CSS</span>
+                                    <span class="js">JAVASCRIPT</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="projet-skill">
+                            <span class="vu-job"><i class="fa-solid fa-eye"></i><a href="index.html"> voir le projet</a></span>
+                            <span><i class="fa-brands fa-github"></i> <span class="text"> <a href="#">code
+                                        source</a></span></span>
+                        </div>
+                    </div>
+
+                    <div class="projet-item" data-section="e-commerce">
+                        <div class="portfolio">
+                            <img src="image/Capture d’écran_28-9-2026_8412_127.0.0.1.jpeg" alt="logo">
+                            <div>
+                                <p class="title"><i class="fa-solid fa-display"></i> <span>Site E-commerce</span></p>
+                                <p class="text">
+                                    site e-commerce permettant de présenter des produits de qualités avec des prix accessibles, <br> de faire des commandes et d'achéter.
+                                </p>
+                                <div class="technologie">
+                                    <span class="html">HTML</span>
+                                    <span class="css">CSS</span>
+                                    <span class="js">JAVASCRIPT</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="projet-skill">
+                            <span class="vu-job"><i class="fa-solid fa-eye"></i><a href="index.html"> voir le projet</a></span>
+                            <span><i class="fa-brands fa-github"></i> <span class="text"> <a href="#">code
+                                        source</a></span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="projet-footer">
+                    <div class="footer-item1">
+                        <div class="icone"><i class="fa-solid fa-rocket"></i></div>
+                        <div>
+                            <p>Vous avez un projet en tête ? <br> <span>Je suis disponible pour collaborer et donner vie
+                                    à vos idées.</span></p>
+                        </div>
+                    </div>
+                    <div class="footer-item2">
+                        <button type="button" class="btn-contact">Me contacter</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============Section Experience===================== -->
+        <section id="experiences" class="page">
+            <div class="experience">
+                <div class="experience-left">
+                    <h1>Mes EXPERIENCES</h1>
+                    <p class="experience-title">Mon parcours <span>professionnel</span></p>
+                    <p class="experience-text">
+                        Voici mon parcours académiques, mes stages, formations <br>
+                        et experiences qui m'ont permis de dévélopper mes <br>
+                        compétences et d'évoluer dans le domaine du numérique.
+                    </p>
+                    <div class="experience-content">
+                        <p>Domaines d'expériences</p>
+                        <div>
+                            <span class="icone"> <i class="fa-solid fa-code"></i> </span>
+                            <span class="title">Développement web</span> <br>
+                            <progress value="90" max="100"></progress>
+                            <span class="bar">90%</span>
+                        </div>
+                        <div>
+                            <span class="icone"> <i class="fa-solid fa-display"></i>
+                            </span> <span class="title">Application Web</span> <br>
+                            <progress value="60" max="100"></progress>
+                            <span class="bar">60%</span>
+                        </div>
+                        <div>
+                            <span class="icone"> <i class="fa-solid fa-database"> </span></i>
+                            <span class="title">Base de donnée</span> <br>
+                            <progress value="90" max="100"></progress>
+                            <span class="bar">90%</span>
+                        </div>
+                        <div>
+                            <span class="icone"> <i class="fa-solid fa-users-gear"></i> </span>
+                            <span class="title">Gestion de projet</span> <br>
+                            <progress value="60" max="100"></progress>
+                            <span class="bar">60%</span>
+                        </div>
+                        <div>
+                            <span class="icone"> <i class="fa-solid fa-network-wired"></i> </span>
+                            <span class="title">Réseaux et systemes</span> <br>
+                            <progress value="60" max="100"></progress>
+                            <span class="bar">60%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="experience-right">
+                    <div>
+                        <span class="skill">2024-aujourd'hui</span>
+                        <p class="text-item1">Etudiant en Génie Informatique - Licence 2</p>
+                        <p class="text-item2">Université Barack Obama de Guinée Conakry</p>
+                        <p class="text">
+                            Formation approfondie en informatique: Développement, Bases de données, <br>
+                            Réseaux, Systèmes, Algorithmes et Gestion de projets.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==========Section contact=========================== -->
+        <section id="contact" class="page">
+            <div class="contact">
+                <div class="contact-left">
+                    <h1>Me contacter</h1>
+                    <p class="title">Restons en <span>contact !</span></p>
+                    <p class="text">Vous avez un projet, une idée ou simplement <br> une question? N'hésitez pas à me
+                        contacter. <br> Je réponds généralement sous <span>24h</span>.</p>
+
+                    <div class="info">
+                        <div class="icone"><i class="fa-solid fa-envelope"></i></div>
+                        <p>Email <br> <span> nemagbilemou3@gmail.com</span></p>
+                    </div>
+                    <div class="info">
+                        <p class="icone"><i class="fa-solid fa-phone"></i></p>
+                        <p>Télephone <br> <span>+224 623084207</span></p>
+                    </div>
+                    <div class="info">
+                        <p class="icone"><i class="fa-solid fa-location-dot"></i></p>
+                        <p>Localisation <br><span>Conakry, Guinée</span></p>
+                    </div>
+                    <div class="info">
+                        <p class="icone"><i class="fa-solid fa-clock"></i></p>
+                        <p>Disponibilité <br> <span>Lun-Ven:8h-18h</span></p>
+                    </div>
+
+                    <div class="social-login">
+                        <p>Retrouvez-moi sur</p>
+                        <a href="https://github.com/nema-tech"><i class="fa-brands fa-github"><br>
+                                <span>Github</span></i></a>
+                        <a href="https://wwww.linkedin.com/in/nema-gbilemou"><i class="fa-brands fa-linkedin"><br>
+                                <span>linkedin</span></i></a>
+                        <a href="https://wwww.facebook.com/nema.gbilemou.2025"><i class="fa-brands fa-facebook"><br>
+                                <span>facebook</span></i></a>
+                        <a
+                            href="https://wa.me/224623084207?text=Bonjour%20Nema,%20Je%20viens%20de%20voir%20votre%20portfolio.">
+                            <i class="fa-brands fa-whatsapp"><br> <span>whatsapp</span></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-right">
+                    <form class="form-contact" action="https://formspree.io/f/mqpkzqyn" method="post">
+                        <div class="form-title">
+                            <i class="fa-solid" fa-paper-plane></i>
+                            <p>Envoyez-moi un message <br> <span>Remplissez le formulaire ci-dessous, je vous réponderai
+                                    dès que possible.</span></p>
+                        </div>
+
+                        <div class="form-group">
+                            <div>
+                                <label for="nom">Nom complet</label> <br>
+                                <input type="text" name="nom" placeholder="votre nom" required>
+                            </div>
+                            <div>
+                                <label for="email">Email</label> <br>
+                                <input type="email" name="email" placeholder="votre email" required> <br>
+                            </div>
+                        </div>
+
+                        <label for="sujet">Sujet</label> <br>
+                        <input type="text" name="sujet" placeholder="objet de votre message" required> <br>
+                        <label for="message">Message</label> <br>
+                        <textarea name="message" placeholder="votre message" required></textarea> <br>
+
+                        <button id="submit-btn" type="submit"><i class="fa-solid" fa-paper-plane></i>Envoyer le
+                            message</button>
+                        <p id="form-message"></p>
+                    </form>
+                    <div class="located">
+                        <p><i class="fa-solid fa-location-dot"></i> <span class="text1">Conakry, Guinée</span> <br>
+                            <span class="text2"> Je suis disponible
+                                pour des <br> <span class="text3">collaborations ou à distance.</span></span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ==========Section CV================================== -->
+        <section id="cv" class="page">
+            <div class="cv">
+                <h1 class="cv-title">Mon CV</h1>
+                <iframe title="cv" src="https://nema-tech.github.io/CV-PRO/" class="cv-iframe"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 <span>Nèma Gbilémou</span> Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
